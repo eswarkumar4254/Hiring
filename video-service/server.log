@@ -1,0 +1,287 @@
+
+> iona-video-service@1.0.0 start
+> node src/server.js
+
+Video Service API running on port 4000
+Socket connected: GInWwd0zh3H44c1PAAAB
+Socket GInWwd0zh3H44c1PAAAB joined session KYL9DP6U as caller
+Socket connected: naFw5lzq2Rg0r0giAAAD
+Socket naFw5lzq2Rg0r0giAAAD joined session KYL9DP6U as callee
+Session KYL9DP6U is now ready (2 users)
+Socket disconnected: GInWwd0zh3H44c1PAAAB
+Emitted peer-disconnected to session KYL9DP6U
+Socket disconnected: naFw5lzq2Rg0r0giAAAD
+Emitted peer-disconnected to session KYL9DP6U
+Socket connected: JCaFh9SOwAVnRwcPAAAF
+Socket JCaFh9SOwAVnRwcPAAAF joined session 9WVQFBS8 as caller
+Socket connected: NoNfX0LNk_PyEH4zAAAH
+Socket NoNfX0LNk_PyEH4zAAAH joined session 9WVQFBS8 as callee
+Session 9WVQFBS8 is now ready (2 users)
+Socket disconnected: JCaFh9SOwAVnRwcPAAAF
+Emitted peer-disconnected to session 9WVQFBS8
+Socket disconnected: NoNfX0LNk_PyEH4zAAAH
+Emitted peer-disconnected to session 9WVQFBS8
+Socket connected: mv1iqbzUPwCV2lWDAAAJ
+Socket mv1iqbzUPwCV2lWDAAAJ joined session 9WVQFBS8 as caller
+Socket connected: OquRdinEcLJdSedHAAAL
+Socket OquRdinEcLJdSedHAAAL joined session 9WVQFBS8 as callee
+Session 9WVQFBS8 is now ready (2 users)
+Socket disconnected: mv1iqbzUPwCV2lWDAAAJ
+Emitted peer-disconnected to session 9WVQFBS8
+Socket disconnected: OquRdinEcLJdSedHAAAL
+Emitted peer-disconnected to session 9WVQFBS8
+Socket connected: -F93P3Qmv9qbmGLNAAAN
+Socket -F93P3Qmv9qbmGLNAAAN joined session 9WVQFBS8 as caller
+Socket disconnected: -F93P3Qmv9qbmGLNAAAN
+Emitted peer-disconnected to session 9WVQFBS8
+Socket connected: qcFYoUBFsgHnIqxJAAAP
+Socket qcFYoUBFsgHnIqxJAAAP joined session 9WVQFBS8 as caller
+Socket disconnected: qcFYoUBFsgHnIqxJAAAP
+Emitted peer-disconnected to session 9WVQFBS8
+Socket connected: 4mnoTOM8FYSjTjSsAAAR
+Socket 4mnoTOM8FYSjTjSsAAAR joined session W4WJH2IB as caller
+Socket connected: bfCexAcJe9Ao0e4HAAAT
+Socket bfCexAcJe9Ao0e4HAAAT joined session W4WJH2IB as callee
+Session W4WJH2IB is now ready (2 users)
+Socket disconnected: bfCexAcJe9Ao0e4HAAAT
+Emitted peer-disconnected to session W4WJH2IB
+Socket connected: milibKqhWjypCyd2AAAV
+Socket milibKqhWjypCyd2AAAV joined session W4WJH2IB as callee
+Session W4WJH2IB is now ready (2 users)
+Socket disconnected: 4mnoTOM8FYSjTjSsAAAR
+Emitted peer-disconnected to session W4WJH2IB
+Socket disconnected: milibKqhWjypCyd2AAAV
+Emitted peer-disconnected to session W4WJH2IB
+Socket connected: namc07WOUNHnt0J_AAAX
+Socket namc07WOUNHnt0J_AAAX joined session B1XGU7WQ as caller
+Socket connected: I9k9s4nPguGf06ZdAAAZ
+Socket I9k9s4nPguGf06ZdAAAZ joined session B1XGU7WQ as callee
+Session B1XGU7WQ is now ready (2 users)
+Socket disconnected: namc07WOUNHnt0J_AAAX
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: ET5OO06YEFy24DSKAAAb
+Socket ET5OO06YEFy24DSKAAAb joined session B1XGU7WQ as callee
+Session B1XGU7WQ is now ready (2 users)
+Socket disconnected: I9k9s4nPguGf06ZdAAAZ
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: ae7i4e4lkpLV6ecJAAAd
+Socket ae7i4e4lkpLV6ecJAAAd joined session B1XGU7WQ as callee
+Session B1XGU7WQ is now ready (2 users)
+Socket disconnected: ET5OO06YEFy24DSKAAAb
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: DglQv3dM9CvltBNuAAAf
+Socket DglQv3dM9CvltBNuAAAf joined session B1XGU7WQ as callee
+Session B1XGU7WQ is now ready (2 users)
+Socket disconnected: DglQv3dM9CvltBNuAAAf
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: HfKFUPGokjHx7kgvAAAh
+Socket HfKFUPGokjHx7kgvAAAh joined session B1XGU7WQ as callee
+Session B1XGU7WQ is now ready (2 users)
+Socket disconnected: HfKFUPGokjHx7kgvAAAh
+Emitted peer-disconnected to session B1XGU7WQ
+Socket disconnected: ae7i4e4lkpLV6ecJAAAd
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: 5MLSjKlO1kxom2CpAAAk
+Socket 5MLSjKlO1kxom2CpAAAk joined session B1XGU7WQ as caller
+Socket disconnected: 5MLSjKlO1kxom2CpAAAk
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: BZ_lq0_icqSy78PuAAAm
+Socket BZ_lq0_icqSy78PuAAAm joined session B1XGU7WQ as caller
+Socket disconnected: BZ_lq0_icqSy78PuAAAm
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: GadCAAblQBfz0EJIAAAo
+Socket GadCAAblQBfz0EJIAAAo joined session B1XGU7WQ as caller
+Socket disconnected: GadCAAblQBfz0EJIAAAo
+Emitted peer-disconnected to session B1XGU7WQ
+Socket connected: 75men19BgaFCLInJAAAq
+Socket 75men19BgaFCLInJAAAq joined session 7D3J7J90 as caller
+Socket connected: 4rjCSAl1hi6xgxy7AAAs
+Socket 4rjCSAl1hi6xgxy7AAAs joined session 7D3J7J90 as callee
+Session 7D3J7J90 is now ready (2 users)
+Socket disconnected: 75men19BgaFCLInJAAAq
+Emitted peer-disconnected to session 7D3J7J90
+Socket disconnected: 4rjCSAl1hi6xgxy7AAAs
+Emitted peer-disconnected to session 7D3J7J90
+Socket connected: 4Xsvyy7pdQ0FFdvGAAAu
+Socket 4Xsvyy7pdQ0FFdvGAAAu joined session HW9MY1BV as caller
+Socket connected: NKOY-G4fSEvMLT3QAAAw
+Socket NKOY-G4fSEvMLT3QAAAw joined session HW9MY1BV as callee
+Session HW9MY1BV is now ready (2 users)
+Socket disconnected: NKOY-G4fSEvMLT3QAAAw
+Emitted peer-disconnected to session HW9MY1BV
+Socket disconnected: 4Xsvyy7pdQ0FFdvGAAAu
+Emitted peer-disconnected to session HW9MY1BV
+Socket connected: Y2S0Ai9VNjhfdPt-AAAy
+Socket Y2S0Ai9VNjhfdPt-AAAy joined session A0GGVG6Q as caller
+Socket connected: 1Om57OlyXCPiBwb1AAA0
+Socket 1Om57OlyXCPiBwb1AAA0 joined session A0GGVG6Q as callee
+Session A0GGVG6Q is now ready (2 users)
+Socket disconnected: 1Om57OlyXCPiBwb1AAA0
+Emitted peer-disconnected to session A0GGVG6Q
+Socket disconnected: Y2S0Ai9VNjhfdPt-AAAy
+Emitted peer-disconnected to session A0GGVG6Q
+Socket connected: xKrYXShIV7mHwBNUAAA2
+Socket xKrYXShIV7mHwBNUAAA2 joined session 31D5VD48 as caller
+Socket disconnected: xKrYXShIV7mHwBNUAAA2
+Emitted peer-disconnected to session 31D5VD48
+Socket connected: 7-1dxo6hCHflTmpdAAA4
+Socket 7-1dxo6hCHflTmpdAAA4 joined session 31D5VD48 as caller
+Socket disconnected: 7-1dxo6hCHflTmpdAAA4
+Emitted peer-disconnected to session 31D5VD48
+Socket connected: jxqnh4WGxf2Kdhd2AAA6
+Socket jxqnh4WGxf2Kdhd2AAA6 joined session 0MS8FQVL as caller
+Socket connected: ZvrUhbgd78NDyUiIAAA8
+Socket ZvrUhbgd78NDyUiIAAA8 joined session 0MS8FQVL as callee
+Session 0MS8FQVL is now ready (2 users)
+Socket disconnected: ZvrUhbgd78NDyUiIAAA8
+Emitted peer-disconnected to session 0MS8FQVL
+Socket disconnected: jxqnh4WGxf2Kdhd2AAA6
+Emitted peer-disconnected to session 0MS8FQVL
+Socket connected: u74RrcZJbSVni6HlAAA-
+Socket u74RrcZJbSVni6HlAAA- joined session 0MS8FQVL as caller
+Socket disconnected: u74RrcZJbSVni6HlAAA-
+Emitted peer-disconnected to session 0MS8FQVL
+Socket connected: 9-CgWqFXxIoK7fDEAABA
+Socket 9-CgWqFXxIoK7fDEAABA joined session 0MS8FQVL as caller
+Socket disconnected: 9-CgWqFXxIoK7fDEAABA
+Emitted peer-disconnected to session 0MS8FQVL
+Socket connected: FeGknks9vq9C_U2cAABC
+Socket FeGknks9vq9C_U2cAABC joined session 3QMLYG9J as caller
+Socket connected: UA9VgztlqoR_Wn1NAABE
+Socket UA9VgztlqoR_Wn1NAABE joined session ERO6LHCQ as caller
+Socket disconnected: FeGknks9vq9C_U2cAABC
+Emitted peer-disconnected to session 3QMLYG9J
+Socket disconnected: UA9VgztlqoR_Wn1NAABE
+Emitted peer-disconnected to session ERO6LHCQ
+Socket connected: gNYgDjDhhwdX_HYYAABG
+Socket gNYgDjDhhwdX_HYYAABG joined session ERO6LHCQ as caller
+Socket disconnected: gNYgDjDhhwdX_HYYAABG
+Emitted peer-disconnected to session ERO6LHCQ
+Socket connected: tpMdMVBFDvLMqS8zAABI
+Socket tpMdMVBFDvLMqS8zAABI joined session 4BYB8J6W as caller
+Socket connected: aD2kfTAjdeYH2yZ6AABK
+Socket aD2kfTAjdeYH2yZ6AABK joined session 4BYB8J6W as callee
+Session 4BYB8J6W is now ready (2 users)
+Socket disconnected: aD2kfTAjdeYH2yZ6AABK
+Emitted peer-disconnected to session 4BYB8J6W
+Socket disconnected: tpMdMVBFDvLMqS8zAABI
+Emitted peer-disconnected to session 4BYB8J6W
+Socket connected: fHgQ0UvnOQHkLFOZAABM
+Socket fHgQ0UvnOQHkLFOZAABM joined session 4BYB8J6W as caller
+Socket disconnected: fHgQ0UvnOQHkLFOZAABM
+Emitted peer-disconnected to session 4BYB8J6W
+Socket connected: PY18neSPqbzJdXuqAABP
+Socket PY18neSPqbzJdXuqAABP joined session 4BYB8J6W as caller
+Socket disconnected: PY18neSPqbzJdXuqAABP
+Emitted peer-disconnected to session 4BYB8J6W
+Socket connected: GSGg0oIP5QJzFlnaAABR
+Socket GSGg0oIP5QJzFlnaAABR joined session 08VFWLMT as caller
+Socket connected: HeulB0xrtY97XIDBAABT
+Socket HeulB0xrtY97XIDBAABT joined session 08VFWLMT as callee
+Session 08VFWLMT is now ready (2 users)
+Socket disconnected: HeulB0xrtY97XIDBAABT
+Emitted peer-disconnected to session 08VFWLMT
+Socket disconnected: GSGg0oIP5QJzFlnaAABR
+Emitted peer-disconnected to session 08VFWLMT
+Socket connected: rxaxb1izLjimzwg4AABW
+Socket rxaxb1izLjimzwg4AABW joined session 08VFWLMT as caller
+Socket connected: Yrv1e0Aei0O2HCIHAABY
+Socket Yrv1e0Aei0O2HCIHAABY joined session 08VFWLMT as callee
+Session 08VFWLMT is now ready (2 users)
+Socket disconnected: rxaxb1izLjimzwg4AABW
+Emitted peer-disconnected to session 08VFWLMT
+Socket disconnected: Yrv1e0Aei0O2HCIHAABY
+Emitted peer-disconnected to session 08VFWLMT
+Socket connected: Yox5iTJEigvHJ7skAABa
+Socket Yox5iTJEigvHJ7skAABa joined session L7KGHSMB as caller
+Socket connected: NNV1pbllrt-JEhHbAABc
+Socket NNV1pbllrt-JEhHbAABc joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: Yox5iTJEigvHJ7skAABa
+Emitted peer-disconnected to session L7KGHSMB
+Socket disconnected: NNV1pbllrt-JEhHbAABc
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: _CrgKquf4TtTVC8uAABf
+Socket _CrgKquf4TtTVC8uAABf joined session L7KGHSMB as caller
+Socket connected: x2YIPBMtk5rSvIPBAABh
+Socket x2YIPBMtk5rSvIPBAABh joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: _CrgKquf4TtTVC8uAABf
+Emitted peer-disconnected to session L7KGHSMB
+Socket disconnected: x2YIPBMtk5rSvIPBAABh
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: 8h4zSsWDI7FsdFA_AABk
+Socket 8h4zSsWDI7FsdFA_AABk joined session L7KGHSMB as caller
+Socket connected: qtwzCXWuF6JolUopAABm
+Socket qtwzCXWuF6JolUopAABm joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: 8h4zSsWDI7FsdFA_AABk
+Emitted peer-disconnected to session L7KGHSMB
+Socket disconnected: qtwzCXWuF6JolUopAABm
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: leRjiTiTfxicJRgGAABp
+Socket leRjiTiTfxicJRgGAABp joined session L7KGHSMB as caller
+Socket connected: KeApwDt7RRQObtyqAABr
+Socket KeApwDt7RRQObtyqAABr joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: leRjiTiTfxicJRgGAABp
+Emitted peer-disconnected to session L7KGHSMB
+Socket disconnected: KeApwDt7RRQObtyqAABr
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: tO_s7hNU8rOw5zCcAABu
+Socket tO_s7hNU8rOw5zCcAABu joined session L7KGHSMB as caller
+Socket connected: 2qxvTs1UOaub0gTtAABw
+Socket 2qxvTs1UOaub0gTtAABw joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: 2qxvTs1UOaub0gTtAABw
+Emitted peer-disconnected to session L7KGHSMB
+Socket disconnected: tO_s7hNU8rOw5zCcAABu
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: rl5ElBNENtNyJHNiAABz
+Socket rl5ElBNENtNyJHNiAABz joined session L7KGHSMB as caller
+Socket connected: pPIqSiZ6_E5tPASvAAB1
+Socket pPIqSiZ6_E5tPASvAAB1 joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: rl5ElBNENtNyJHNiAABz
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: iykE8msDgEgwS2tBAAB3
+Socket iykE8msDgEgwS2tBAAB3 joined session L7KGHSMB as callee
+Session L7KGHSMB is now ready (2 users)
+Socket disconnected: iykE8msDgEgwS2tBAAB3
+Emitted peer-disconnected to session L7KGHSMB
+Socket disconnected: pPIqSiZ6_E5tPASvAAB1
+Emitted peer-disconnected to session L7KGHSMB
+Socket connected: FFgLrd9xahTmrelUAAB5
+Socket FFgLrd9xahTmrelUAAB5 joined session QVNGDX7L as caller
+Socket connected: p8EKcwjNf7QBrZ25AAB7
+Socket p8EKcwjNf7QBrZ25AAB7 joined session QVNGDX7L as callee
+Session QVNGDX7L is now ready (2 users)
+Socket disconnected: p8EKcwjNf7QBrZ25AAB7
+Emitted peer-disconnected to session QVNGDX7L
+Socket disconnected: FFgLrd9xahTmrelUAAB5
+Emitted peer-disconnected to session QVNGDX7L
+Socket connected: QV7bWinJQLTeYdvrAAB-
+Socket QV7bWinJQLTeYdvrAAB- joined session QVNGDX7L as caller
+Socket connected: 1zjzjr7E1Z_4nNneAACA
+Socket 1zjzjr7E1Z_4nNneAACA joined session QVNGDX7L as callee
+Session QVNGDX7L is now ready (2 users)
+Socket disconnected: QV7bWinJQLTeYdvrAAB-
+Emitted peer-disconnected to session QVNGDX7L
+Socket disconnected: 1zjzjr7E1Z_4nNneAACA
+Emitted peer-disconnected to session QVNGDX7L
+Socket connected: GNzdVrfX8uvsAq6aAACD
+Socket GNzdVrfX8uvsAq6aAACD joined session QVNGDX7L as caller
+Socket connected: zXIiaibVi82MC-1WAACF
+Socket zXIiaibVi82MC-1WAACF joined session QVNGDX7L as callee
+Session QVNGDX7L is now ready (2 users)
+Socket disconnected: GNzdVrfX8uvsAq6aAACD
+Emitted peer-disconnected to session QVNGDX7L
+Socket connected: PpfMnKFlpyJNkm-RAACH
+Socket PpfMnKFlpyJNkm-RAACH joined session QVNGDX7L as callee
+Session QVNGDX7L is now ready (2 users)
+Socket disconnected: PpfMnKFlpyJNkm-RAACH
+Emitted peer-disconnected to session QVNGDX7L
+Socket connected: ujRLWh9lfqznPkwJAACJ
+Socket ujRLWh9lfqznPkwJAACJ joined session L7KGHSMB as caller
+Socket disconnected: ujRLWh9lfqznPkwJAACJ
+Emitted peer-disconnected to session L7KGHSMB

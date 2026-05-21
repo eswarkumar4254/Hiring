@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Service 1-to-1 Test</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; max-width: 800px; margin: 0 auto; }
+    .video-container { display: flex; gap: 20px; margin-top: 20px; }
+    video { width: 320px; height: 240px; background: #222; border-radius: 8px; }
+    .controls { margin-top: 20px; display: flex; gap: 10px; }
+    .logs { background: #f4f4f4; padding: 10px; height: 200px; overflow-y: auto; margin-top: 20px; font-family: monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Video Service Test</h1>
+  
+  <div class="controls">
+    <button id="btn-create">Create New Session</button>
+    <input type="text" id="session-id" placeholder="Paste Session ID here" />
+    <button id="btn-join">Join Session</button>
+  </div>
+
+  <div class="video-container">
+    <div>
+      <h3>Local</h3>
+      <video id="local-video" autoplay muted playsinline></video>
+      <div>
+        <button id="btn-toggle-audio">Toggle Audio</button>
+        <button id="btn-toggle-video">Toggle Video</button>
+      </div>
+    </div>
+    <div>
+      <h3>Remote</h3>
+      <video id="remote-video" autoplay playsinline></video>
+    </div>
+  </div>
+
+  <div class="logs" id="logs"></div>
+
+  <!-- Socket.io and our VideoClient class -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="video-client.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
